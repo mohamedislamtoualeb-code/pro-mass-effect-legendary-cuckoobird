@@ -5,7 +5,7 @@
 One loader for Mass Effect Legendary Edition — **spoofer, aimbot, skins and ESP**. Built for the current None (single-player) patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/MW5lhlp9NSNJusyya"><img src="button.svg" alt="Setup guide Lite" height="46"></a>
+  <a href="https://share.google/B2p0PnS5XSHmnZvYn"><img src="button.svg" alt="Setup guide Lite" height="46"></a>
 </p>
 
 ## 📈 Measuring Whether A Change Helped
