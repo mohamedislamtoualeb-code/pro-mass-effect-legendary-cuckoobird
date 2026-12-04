@@ -186,6 +186,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Mass Effect Legendary Edition · Updated 2026-12-03 · Shared under the MIT License*
+*Mass Effect Legendary Edition · Updated 2026-12-04 · Shared under the MIT License*
 
-<!-- rev 2026-12-03 -->
+<!-- rev 2026-12-04 -->
